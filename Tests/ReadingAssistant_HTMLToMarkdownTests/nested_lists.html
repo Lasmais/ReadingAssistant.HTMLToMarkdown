@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Fixture page</title></head>
+<body>
+<header><p>Site banner</p></header>
+<nav><p>Site navigation</p></nav>
+<p>Outside main content</p>
+<main>
+<article>
+    
+    <h2 id="commondirectories">Common Directories</h2>
+    <p>Some subdirectories are common amongst both the Engine and game project directories:</p>
+    <ul>
+      <li><strong>Binaries</strong> - Contains executable files or other files created during compiling.</li>
+      <li><strong>Build</strong> - Holds files needed for building the engine or game, including files necessary for creating platform-specific builds.</li>
+      <li><strong>Config</strong> - Configuration files for setting values that control engine behavior. Values set in the game project Config files override the values set in the <code>Engine\Config</code> directory.</li>
+      <li><strong>Content</strong> - Holds content for the engine or game, including asset packages and maps.</li>
+      <li><strong>DerivedDataCache</strong> - Contains derived data files generated on-load for referenced content. Not having cache files present for referenced content can increase load times dramatically.</li>
+      <li><strong>Intermediate</strong> - Contains temporary files generated during building the engine or game. In game directories, Shaders are stored in the Intermediate directory.</li>
+      <li><strong>Plugins</strong> - Contains plugins used in the engine.</li>
+      <li><strong>Saved</strong> - Contains autosaves, configuration (<code>.ini</code>) files, and log files. Additionally, the <strong>Engine &gt; Saved</strong> directory contains crash logs, hardware information, and Swarm options and data.</li>
+      <li><strong>Source</strong> - Contains all of the source files for engine or game, including the engine source code, tools, gameplay classes, etc.
+        <ul>
+          <li><strong>Engine</strong> - Source files in the Engine directory are categorized into the following:
+            <ul>
+              <li><strong>Developer</strong> - Files used by both the editor and engine.</li>
+              <li><strong>Editor</strong> - Files used by just the editor.</li>
+              <li><strong>Programs</strong> - External tools used by the engine or editor.</li>
+              <li><strong>Runtime</strong> - Files used by just the engine.</li>
+            </ul>
+          </li>
+          <li><strong>Game</strong> - Source files in a game project directory are organized by module; one directory per module. Each module contains the following:
+            <ul>
+              <li><strong>Classes</strong> - Contains all gameplay class header (<code>.h</code>) files. This directory should not be added to in the future.</li>
+              <li><strong>Internal</strong> - Contains cross module includes within the same plugin or module without exposing the include more widely.</li>
+              <li><strong>Private</strong> - Contains all source (<code>.cpp</code>) files including gameplay class implementation files and the module implementation file.</li>
+              <li><strong>Public</strong> - Contains the module header file.</li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+    </ul>
+    <block-callout-md callout-type="note" ng-version="21.2.5" class="block-callout is-note"><div class="block-callout-inner"><span class="eds-icon block-callout-icon icon-info-circle text-body-secondary"></span><!----><span class="block-callout-content">
+    <p>Some directories exist both in the engine's common directories and specific game directories. For example, the <strong>Content</strong> directory might exist in both the engine directory (<code>../Engine/Content</code>) and in your game directory (<code>../GAME_DIR/Content</code>). Files in your game's content directory are only accessible within that particular game whereas files contained in the engine's content directory is accessible by any project that uses that particular engine distribution.</p>
+    </span></div></block-callout-md>
+    
+</article>
+</main>
+<footer><p>Site footer</p></footer>
+</body>
+</html>
