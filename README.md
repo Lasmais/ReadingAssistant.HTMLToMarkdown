@@ -1,4 +1,4 @@
-The Reading Assistant HTML parser transforms HTML content into markdown, which is a displayable format without redundant elements. 
-The package also incorporates unit tests.
+The Reading Assistant HTML parser converts HTML content into markdown, a displayable format without redundant elements. The package also includes unit tests. Should the parser skip an HTML element during import, you can add support for it and submit your changes as a pull request. Pull request needs to include unit test with '<link rel="canonical" href="https://link/affect_page">'
 
-The Reading Assistant application currently supports most complex types, including nested markdown lists. For the time being, however, it does not support tables within lists.
+
+Currently, the Reading Assistant application supports most complex types, such as nested markdown lists. For the time being, however, it does not support tables within lists. If you encounter an unsupported markdown issue in the Reading Assistant application, please contact support.
